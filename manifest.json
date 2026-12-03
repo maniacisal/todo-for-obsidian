@@ -1,0 +1,9 @@
+{
+  "id": "todo-workplace-sync",
+  "name": "To Do Workplace Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Manage tasks in a native workspace and sync configured Microsoft To Do lists with identity review.",
+  "author": "Salvatore-Maniaci_kupilot and Rabbit (zhuzhige)",
+  "isDesktopOnly": false
+}
